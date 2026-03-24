@@ -101,3 +101,7 @@ notice the state must combine with `/`, see: [https://github.com/aasm/aasm/issue
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin my-new-feature`)
 5. Create new Pull Request
+
+## Links
+
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/rails-admin-aasm)
